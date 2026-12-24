@@ -12,6 +12,7 @@ MGH.CO is a web design, technical SEO and AI-search (GEO) optimization agency. W
 ## Open Source Projects
 
 - **[crawlforge](https://github.com/mghdotco/crawlforge)** (`Go`) — Zero-dependency concurrent site audit engine for Technical SEO, Core Web Vitals performance budgets, Security headers, and AI-search (GEO/AEO), with SARIF v2.1.0 CI export, diff regression gating, REST API, and embedded web dashboard.
+- **[web-audit-skills](https://github.com/mghdotco/web-audit-skills)** (`Python`) — 7 zero-dependency Agent Skills (performance, technical SEO, structured data, accessibility, security headers, GEO/AEO, and WordPress) for Claude Code, Codex, Cursor, and Copilot.
 - **[llms-txt-lint](https://github.com/mghdotco/llms-txt-lint)** (`Node.js / TypeScript types`) — Zero-dependency CLI and library validator for `llms.txt` and `llms-full.txt` discovery files aligned with the `llmstxt.org` specification.
 
 ## Links
