@@ -9,6 +9,11 @@ MGH.CO is a web design, technical SEO and AI-search (GEO) optimization agency. W
 - GEO/AEO for Google and AI answers
 - Website speed and Core Web Vitals
 
+## Open Source Projects
+
+- **[crawlforge](https://github.com/mghdotco/crawlforge)** (`Go`) — Zero-dependency concurrent site audit engine for Technical SEO, Core Web Vitals performance budgets, Security headers, and AI-search (GEO/AEO), with SARIF v2.1.0 CI export, diff regression gating, REST API, and embedded web dashboard.
+- **[llms-txt-lint](https://github.com/mghdotco/llms-txt-lint)** (`Node.js / TypeScript types`) — Zero-dependency CLI and library validator for `llms.txt` and `llms-full.txt` discovery files aligned with the `llmstxt.org` specification.
+
 ## Links
 
 - Website: https://mghdotco.ir
