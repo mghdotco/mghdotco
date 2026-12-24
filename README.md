@@ -1,16 +1,18 @@
-## Hi there 👋
+# MGH.CO
 
-<!--
-**mghdotco/mghdotco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MGH.CO is a web design, technical SEO and AI-search (GEO) optimization agency. We build faster websites designed to be visible in Google and in AI answers.
 
-Here are some ideas to get you started:
+## Services
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- WordPress and custom web design
+- Technical SEO audits and optimization
+- GEO/AEO for Google and AI answers
+- Website speed and Core Web Vitals
+
+## Links
+
+- Website: https://mghdotco.ir
+- Free audit: https://mghdotco.ir/audit/
+- Instagram: https://www.instagram.com/mghdotco.ir/
+- YouTube: https://www.youtube.com/@mghdotco
+- Telegram: https://t.me/mghdotco
